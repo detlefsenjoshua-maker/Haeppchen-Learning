@@ -84,6 +84,14 @@ test("führt das crowd.li-Ökosystem in den passenden Kategorien", () => {
   assert.equal(crowdfunding.category, "finance");
 });
 
+test("führt die Kitebeach-Mitgliedschaft mit Saisonpreis und Voraussetzungen", () => {
+  const entry = data.entries.find((item) => item.id === "swiss-kitesurf-silvaplana-2027");
+  assert.equal(entry.category, "continuous");
+  assert.equal(entry.price, "CHF 100.– / Saison");
+  assert.match(entry.description, /Haftpflichtversicherung/);
+  assert.match(entry.description, /Fahrlevel/);
+});
+
 test("führt START Vaduz nur einmal und mit offizieller Website", () => {
   const result = data.entries.filter((entry) => entry.id === "start-vaduz");
   assert.equal(result.length, 1);

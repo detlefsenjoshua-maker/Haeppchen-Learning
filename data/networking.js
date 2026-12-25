@@ -187,6 +187,17 @@ const networkingData = {
       website: "https://maun-ten.com/"
     },
     {
+      id: "swiss-kitesurf-silvaplana-2027",
+      name: "Saison Member Kitebeach Silvaplana 2027",
+      category: "continuous",
+      description: "Memberclub für selbstständige Kitesurferinnen und Kitesurfer an der Kitebeach Silvaplana; Voraussetzung sind eine in der Schweiz gültige Haftpflichtversicherung und ausreichendes Fahrlevel.",
+      location: "Kitebeach Silvaplana",
+      schedule: "Saison 2027",
+      price: "CHF 100.– / Saison",
+      tags: ["Kitesurf", "Memberclub", "Sport"],
+      website: "https://shop.kitesailing.ch/en/startseite/swisskitesurf/saison-member-kitebeach-silvaplana"
+    },
+    {
       id: "netzwerk-liechtenstein-li",
       name: "netzwerk-liechtenstein.li",
       category: "continuous",
@@ -271,6 +282,15 @@ const networkingData = {
       schedule: "Täglich neue Jobs aus der Pendler-Region",
       tags: ["Stellenportal", "Liechtenstein", "Filter"],
       website: "https://joblie.li/stellenangebote"
+    },
+    {
+      id: "gassner-personalberatung",
+      name: "Gassner Personalberatung Est.",
+      category: "jobs",
+      description: "Neutrale Personalberatung und Personalvermittlung in Liechtenstein und der Schweiz, unter anderem für Gastronomie, Catering und Schlüsselpositionen.",
+      location: "Triesen",
+      tags: ["Personalberatung", "Personalvermittlung", "Recruiting"],
+      website: "https://www.gassnerpersonal.li/"
     },
     {
       id: "bg-ost-sued-kmu",
@@ -441,6 +461,33 @@ const networkingData = {
       description: "Plattform für Energie, regulatorische Verpflichtungen, Nachhaltigkeit und Innovation auf gemeinsamer Datengrundlage – für Industrieunternehmen.",
       tags: ["Nachhaltigkeit", "Reporting", "Innovation", "Industrie"],
       website: "https://begamo.com/en/"
+    },
+    {
+      id: "floin-ag",
+      name: "Floin AG",
+      category: "companies",
+      description: "Registrierter Anbieter virtueller Vermögensdienstleistungen (VASP) mit Krypto-Plattform und Fokus auf Sicherheit und Compliance.",
+      location: "Vaduz",
+      tags: ["Krypto", "VASP", "Compliance"],
+      website: "https://floin.com/de/"
+    },
+    {
+      id: "graber-advisory",
+      name: "Graber Advisory Anstalt",
+      category: "companies",
+      description: "Compliance- und Rechtsdienstleistungen zu Regulatory Compliance, Financial Crime, Sanktionen, Cyber Security und Datenschutz.",
+      location: "Vaduz",
+      tags: ["Compliance", "Datenschutz", "Cyber Security"],
+      website: "https://www.gaa.li/"
+    },
+    {
+      id: "gst-network-ag",
+      name: "GST Network AG",
+      category: "companies",
+      description: "Expertennetzwerk für Projektmanagement, Koordination, Firmengründungen, Unternehmensstrukturen und Investment- sowie Start-up-Vorhaben.",
+      location: "Vaduz · international",
+      tags: ["Projektmanagement", "Firmengründung", "Netzwerk"],
+      website: "https://www.gst-network.com/"
     },
     {
       id: "universitaet-liechtenstein",
