@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Networking-Optionen, Events und Organisationen in Liechtenstein und Umgebung.">
+    <meta name="theme-color" content="#111418">
+    <title>Networking Liechtenstein &amp; Umgebung</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./data/networking.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./" aria-label="Networking Liechtenstein Startseite">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>
+            <strong>Networking</strong>
+            <small>Liechtenstein &amp; Umgebung</small>
+          </span>
+        </a>
+        <span class="region-badge">LI · Region</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Vernetzt in der Region</p>
+        <h1 id="page-title">Networking in Liechtenstein <span>& Umgebung</span></h1>
+        <p class="hero-text">Events, kontinuierliche Formate und Organisationen an einem Ort.</p>
+      </section>
+
+      <section class="directory" aria-labelledby="directory-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Übersicht</p>
+            <h2 id="directory-title">Kontakte &amp; Möglichkeiten</h2>
+          </div>
+          <p id="result-count" class="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="controls">
+          <div class="search-wrapper">
+            <label class="visually-hidden" for="search">Einträge durchsuchen</label>
+            <input id="search" type="search" placeholder="Name, Ort oder Stichwort suchen" autocomplete="off">
+          </div>
+          <div id="category-filters" class="category-filters" role="group" aria-label="Nach Kategorie filtern"></div>
+        </div>
+
+        <div id="entries" class="entry-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>Die Übersicht wird aufgebaut</h3>
+          <p id="empty-message">Die Inhalte werden schrittweise ergänzt und erscheinen hier automatisch nach Kategorie.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>Networking Liechtenstein &amp; Umgebung</span>
+        <span>Arbeitslisten · Angaben ohne Gewähr</span>
+      </div>
+    </footer>
+  </body>
+</html>
