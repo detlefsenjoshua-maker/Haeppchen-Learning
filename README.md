@@ -16,13 +16,14 @@ Anschliessend `http://127.0.0.1:8080` öffnen.
 
 Kategorien und Einträge werden zentral in `data/networking.js` gepflegt. Die App bietet Suche sowie Filter nach Kategorie.
 
-Die ersten Einträge stammen aus bereitgestellten Arbeitslisten. Die Jobportal-Einträge wurden zusätzlich anhand öffentlicher Webinformationen ergänzt; übrige Angaben sind nicht unabhängig verifiziert. Personenbezogene Kontakt-, Rollen- und Verwandtschaftszuordnungen sowie private Chatinhalte werden nicht veröffentlicht.
+Die ersten Einträge stammen aus bereitgestellten Arbeitslisten. Jobportal- und weitere Organisationsdaten wurden zusätzlich anhand öffentlicher Webinformationen ergänzt; übrige Angaben sind nicht unabhängig verifiziert. Personenbezogene Kontakt-, Rollen- und Verwandtschaftszuordnungen sowie private Chatinhalte werden nicht veröffentlicht.
 
 Vorhandene Kategorien:
 
 - `events`: Events
 - `continuous`: Indirektes und kontinuierliches Networking
 - `jobs`: Jobs und Karriere
+- `finance`: Finanzierung und Gründung
 - `foundations`: Stiftungen
 - `companies`: Unternehmen
 - `education`: Bildung, Universität und Forschung

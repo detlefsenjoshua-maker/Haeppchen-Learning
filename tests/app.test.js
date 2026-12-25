@@ -63,6 +63,21 @@ test("findet Jobportale über Stichworte und die Jobs-Kategorie", () => {
   ]);
 });
 
+test("führt Finanzierungs- und Gründungsangebote in einer eigenen Kategorie", () => {
+  const result = filterEntries(data.entries, "", "finance");
+  assert.deepEqual(result.map((entry) => entry.id), [
+    "bg-ost-sued-kmu",
+    "seca-unternehmensfinanzierung",
+    "startzentrum-ahead-zuerich"
+  ]);
+});
+
+test("führt START Vaduz nur einmal und mit offizieller Website", () => {
+  const result = data.entries.filter((entry) => entry.id === "start-vaduz");
+  assert.equal(result.length, 1);
+  assert.equal(result[0].website, "https://www.startvaduz.li/");
+});
+
 test("liefert bei leerer Suche alle Einträge", () => {
   assert.equal(filterEntries(entries).length, entries.length);
 });

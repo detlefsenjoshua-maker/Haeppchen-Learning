@@ -16,6 +16,11 @@ const networkingData = {
       shortLabel: "Jobs & Karriere"
     },
     {
+      id: "finance",
+      label: "Finanzierung & Gründung",
+      shortLabel: "Finanzierung & Gründung"
+    },
+    {
       id: "foundations",
       label: "Stiftungen",
       shortLabel: "Stiftungen"
@@ -121,10 +126,12 @@ const networkingData = {
       id: "start-vaduz",
       name: "START Vaduz",
       category: "continuous",
-      description: "START-Netzwerkanlässe in Vaduz.",
+      description: "Studierenden-Community für Unternehmertum, Workshops und Kontakte zu Startups in Vaduz.",
       location: "Vaduz",
       schedule: "Diverse Anlässe",
-      price: "Kostenlos"
+      price: "Kostenlos",
+      tags: ["Studierende", "Unternehmertum", "Startups"],
+      website: "https://www.startvaduz.li/"
     },
     {
       id: "finance-after-work-lecture-vaduz",
@@ -169,6 +176,26 @@ const networkingData = {
       description: "Podcast von Geopolitical Intelligence Services zu geopolitischen Themen."
     },
     {
+      id: "maun-ten-community-run",
+      name: "[MAUN.TEN] Community Run",
+      category: "continuous",
+      description: "Wöchentlicher Community-Lauf für jedes Leistungsniveau in St. Moritz.",
+      location: "Leichtathletikbahn St. Moritz · gegenüber Via Mezdi 12",
+      schedule: "Jeden Donnerstag · 18 Uhr",
+      price: "Kostenfrei",
+      tags: ["Laufen", "Community", "Sport"],
+      website: "https://maun-ten.com/"
+    },
+    {
+      id: "netzwerk-liechtenstein-li",
+      name: "netzwerk-liechtenstein.li",
+      category: "continuous",
+      description: "Plattform für Unternehmensnetzwerke mit Firmenliste, Veranstaltungen, Kleinanzeigen und KMU-Informationen.",
+      location: "Liechtenstein",
+      tags: ["Firmenliste", "Veranstaltungen", "KMU"],
+      website: "https://www.netzwerk-liechtenstein.li/"
+    },
+    {
       id: "liechtensteinjobs-li",
       name: "liechtensteinjobs.li",
       category: "jobs",
@@ -206,6 +233,33 @@ const networkingData = {
       location: "Liechtenstein · Region",
       tags: ["Stellenportal", "Jobbörse", "Jugendliche", "Ferienjobs", "Nebenjobs", "Praktika"],
       website: "https://www.aha.li/job-alert"
+    },
+    {
+      id: "bg-ost-sued-kmu",
+      name: "BG OST-SÜD Bürgschaftsgenossenschaft für KMU",
+      category: "finance",
+      description: "Von Bund anerkannte Bürgschaftsgenossenschaft, die KMU mit Bürgschaften bis CHF 1 Million bei Bankkrediten unterstützt.",
+      location: "Ostschweiz",
+      tags: ["KMU", "Bürgschaften", "Finanzierung"],
+      website: "https://www.bgost.ch/ueber-uns"
+    },
+    {
+      id: "seca-unternehmensfinanzierung",
+      name: "SECA – Schweizerische Vereinigung für Unternehmensfinanzierung",
+      category: "finance",
+      description: "Interessenvertretung für Private Equity, Venture Capital und Corporate Finance in der Schweiz.",
+      location: "Schweiz",
+      tags: ["Private Equity", "Venture Capital", "Corporate Finance"],
+      website: "https://www.seca.ch/"
+    },
+    {
+      id: "startzentrum-ahead-zuerich",
+      name: "Startzentrum Zürich / Ahead Zürich",
+      category: "finance",
+      description: "Kompetenzzentrum für Gründende und Jungunternehmen im Kanton Zürich; die Angebote sind in Ahead Zürich gebündelt.",
+      location: "Zürich",
+      tags: ["Gründung", "Jungunternehmen", "Innovation"],
+      website: "https://ahead-zh.ch/"
     },
     {
       id: "fuerst-franz-josef-stiftung",
@@ -298,6 +352,15 @@ const networkingData = {
       tags: ["Wirtschaftsprüfung"]
     },
     {
+      id: "schuessler-consulting",
+      name: "Schüßler-Consulting",
+      category: "companies",
+      description: "Unabhängige Executive Advisory aus Liechtenstein für Strategie, Finanzierung, Transaktionen und operative Umsetzung.",
+      location: "Liechtenstein",
+      tags: ["Strategie", "Finanzierung", "Transaktionen"],
+      website: "https://schuessler-consulting.com/"
+    },
+    {
       id: "universitaet-liechtenstein",
       name: "Universität Liechtenstein",
       category: "education",
@@ -357,6 +420,13 @@ const networkingData = {
       category: "other",
       description: "Eigene Podcast-Idee als Netzwerkformat; das Konzept ist noch in Vorbereitung.",
       tags: ["Podcast", "KI", "Wirtschaftsprüfung"]
+    },
+    {
+      id: "strategic-networking-matchmaking",
+      name: "Strategic Networking & Matchmaking",
+      category: "other",
+      description: "Praxisnotizen zu klarer Selbstvorstellung, verlässlicher Kommunikation, frühzeitigem Erscheinen und dem Verbinden passender Kontakte.",
+      tags: ["Selbstvorstellung", "Matchmaking", "Kommunikation"]
     }
   ]
 };
