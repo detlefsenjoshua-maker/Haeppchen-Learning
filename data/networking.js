@@ -11,6 +11,11 @@ const networkingData = {
       shortLabel: "Kontinuierlich"
     },
     {
+      id: "jobs",
+      label: "Jobs & Karriere",
+      shortLabel: "Jobs & Karriere"
+    },
+    {
       id: "foundations",
       label: "Stiftungen",
       shortLabel: "Stiftungen"
@@ -164,6 +169,45 @@ const networkingData = {
       description: "Podcast von Geopolitical Intelligence Services zu geopolitischen Themen."
     },
     {
+      id: "liechtensteinjobs-li",
+      name: "liechtensteinjobs.li",
+      category: "jobs",
+      description: "Stellenportal für Liechtenstein und die benachbarte Südostschweiz mit Jobabo und Merkliste.",
+      location: "Liechtenstein · Südostschweiz",
+      schedule: "Täglich neue Stellenangebote",
+      tags: ["Stellenportal", "Jobabo"],
+      website: "https://www.liechtensteinjobs.li/"
+    },
+    {
+      id: "ostjob-ch",
+      name: "ostjob.ch",
+      category: "jobs",
+      description: "Stellenportal für die Ostschweiz mit Jobabo und Merkliste.",
+      location: "Ostschweiz",
+      schedule: "Täglich neue Stellenangebote",
+      price: "Jobabo kostenlos",
+      tags: ["Stellenportal", "Jobabo"],
+      website: "https://www.ostjob.ch/"
+    },
+    {
+      id: "100000jobs-ch-liechtenstein",
+      name: "100000jobs.ch – Liechtenstein",
+      category: "jobs",
+      description: "Regionale Jobübersicht für Liechtenstein mit Stellenangeboten und Ratgeberinhalten.",
+      location: "Liechtenstein",
+      tags: ["Stellenportal", "Ratgeber"],
+      website: "https://www.100000jobs.ch/region-liechtenstein"
+    },
+    {
+      id: "aha-job-alert",
+      name: "aha Job-Alert",
+      category: "jobs",
+      description: "Job-Alert und Jobbörse für Ferienjobs, Nebenjobs und Praktika in Liechtenstein und der Region.",
+      location: "Liechtenstein · Region",
+      tags: ["Stellenportal", "Jobbörse", "Jugendliche", "Ferienjobs", "Nebenjobs", "Praktika"],
+      website: "https://www.aha.li/job-alert"
+    },
+    {
       id: "fuerst-franz-josef-stiftung",
       name: "Fürst Franz Josef von Liechtenstein Stiftung",
       category: "foundations",
@@ -306,6 +350,13 @@ const networkingData = {
       category: "associations",
       description: "Berufsorganisation im Treuhandwesen mit Ausbildungsangeboten.",
       website: "https://thk.li"
+    },
+    {
+      id: "podcast-ki-schweizer-wirtschaftspruefung",
+      name: "Podcast: KI in der Schweizer Wirtschaftsprüfung",
+      category: "other",
+      description: "Eigene Podcast-Idee als Netzwerkformat; das Konzept ist noch in Vorbereitung.",
+      tags: ["Podcast", "KI", "Wirtschaftsprüfung"]
     }
   ]
 };

@@ -53,6 +53,16 @@ test("berücksichtigt Preisangaben in der Suche", () => {
   assert.deepEqual(result.map((entry) => entry.id), ["event-1"]);
 });
 
+test("findet Jobportale über Stichworte und die Jobs-Kategorie", () => {
+  const result = filterEntries(data.entries, "stellenportal", "jobs");
+  assert.deepEqual(result.map((entry) => entry.id), [
+    "liechtensteinjobs-li",
+    "ostjob-ch",
+    "100000jobs-ch-liechtenstein",
+    "aha-job-alert"
+  ]);
+});
+
 test("liefert bei leerer Suche alle Einträge", () => {
   assert.equal(filterEntries(entries).length, entries.length);
 });
