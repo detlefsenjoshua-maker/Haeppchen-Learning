@@ -196,6 +196,34 @@ const networkingData = {
       website: "https://www.netzwerk-liechtenstein.li/"
     },
     {
+      id: "crowd-li",
+      name: "crowd.li",
+      category: "continuous",
+      description: "Digitale Innovationsplattform, die Wissen, Menschen und Technologie in Liechtenstein verbindet.",
+      location: "Liechtenstein",
+      tags: ["Innovation", "Plattform", "Technologie"],
+      website: "https://crowd.li/"
+    },
+    {
+      id: "expert-hub-li",
+      name: "expert-hub.li",
+      category: "continuous",
+      description: "Zentrale Plattform für digitale Beratung und Expertenwissen aus Liechtenstein.",
+      location: "Liechtenstein",
+      tags: ["Beratung", "Expertenwissen", "Online"],
+      website: "https://expert-hub.li/"
+    },
+    {
+      id: "coworkingspace-li",
+      name: "Coworking Space Vaduz",
+      category: "continuous",
+      description: "Gemeinschaftsbüro mit Arbeitsplätzen, Community, Eventlocation und kostenloser Erstberatung zur Firmengründung.",
+      location: "Vaduz",
+      price: "Flexible Mitgliedschaft CHF 240/Jahr",
+      tags: ["Coworking", "Community", "Firmengründung", "Eventlocation"],
+      website: "https://www.coworkingspace.li/"
+    },
+    {
       id: "liechtensteinjobs-li",
       name: "liechtensteinjobs.li",
       category: "jobs",
@@ -235,6 +263,16 @@ const networkingData = {
       website: "https://www.aha.li/job-alert"
     },
     {
+      id: "joblie-li",
+      name: "joblie.li",
+      category: "jobs",
+      description: "Stellenangebote aus Liechtenstein mit Filtern nach Branche, Ort, Pensum und Arbeitsmodell.",
+      location: "Liechtenstein",
+      schedule: "Täglich neue Jobs aus der Pendler-Region",
+      tags: ["Stellenportal", "Liechtenstein", "Filter"],
+      website: "https://joblie.li/stellenangebote"
+    },
+    {
       id: "bg-ost-sued-kmu",
       name: "BG OST-SÜD Bürgschaftsgenossenschaft für KMU",
       category: "finance",
@@ -260,6 +298,15 @@ const networkingData = {
       location: "Zürich",
       tags: ["Gründung", "Jungunternehmen", "Innovation"],
       website: "https://ahead-zh.ch/"
+    },
+    {
+      id: "crowd-li-crowdfunding",
+      name: "crowd.li Crowdfunding",
+      category: "finance",
+      description: "Finanzierung zukunftsweisender Ideen, Pilotprojekte, Startups und wirkungsorientierter Unternehmen über Crowdfunding.",
+      location: "Liechtenstein",
+      tags: ["Crowdfunding", "Startups", "Pilotprojekte"],
+      website: "https://crowd.li/crowdfunding/"
     },
     {
       id: "fuerst-franz-josef-stiftung",
@@ -359,6 +406,41 @@ const networkingData = {
       location: "Liechtenstein",
       tags: ["Strategie", "Finanzierung", "Transaktionen"],
       website: "https://schuessler-consulting.com/"
+    },
+    {
+      id: "lcx-ag",
+      name: "LCX AG",
+      category: "companies",
+      description: "Liechtensteinisches Blockchain- und Digital-Asset-Unternehmen; lcx.li nimmt laut offiziellem Hinweis keine neuen Registrierungen an.",
+      location: "Vaduz",
+      tags: ["Blockchain", "Digital Assets", "Krypto"],
+      website: "https://lcx.li/"
+    },
+    {
+      id: "ppmc-analytics-ag",
+      name: "ppmc analytics ag",
+      category: "companies",
+      description: "Beratung, Entwicklung, Implementierung, Schulung und Betreuung von Business-Intelligence-Lösungen.",
+      location: "Ruggell",
+      tags: ["Business Intelligence", "Data Analytics"],
+      website: "https://www.ppmcag.com/business-intelligence"
+    },
+    {
+      id: "altmann-consultants",
+      name: "Altmann Consultants GmbH",
+      category: "companies",
+      description: "Compliance-Beratung und Weiterbildung mit In-House-Trainings, Online-Kursen und E-Learning.",
+      location: "Liechtenstein · Schweiz",
+      tags: ["Compliance", "E-Learning", "Weiterbildung"],
+      website: "https://www.altmann-consultants.com/"
+    },
+    {
+      id: "begamo",
+      name: "BeGaMo®",
+      category: "companies",
+      description: "Plattform für Energie, regulatorische Verpflichtungen, Nachhaltigkeit und Innovation auf gemeinsamer Datengrundlage – für Industrieunternehmen.",
+      tags: ["Nachhaltigkeit", "Reporting", "Innovation", "Industrie"],
+      website: "https://begamo.com/en/"
     },
     {
       id: "universitaet-liechtenstein",

@@ -59,7 +59,8 @@ test("findet Jobportale über Stichworte und die Jobs-Kategorie", () => {
     "liechtensteinjobs-li",
     "ostjob-ch",
     "100000jobs-ch-liechtenstein",
-    "aha-job-alert"
+    "aha-job-alert",
+    "joblie-li"
   ]);
 });
 
@@ -68,8 +69,19 @@ test("führt Finanzierungs- und Gründungsangebote in einer eigenen Kategorie", 
   assert.deepEqual(result.map((entry) => entry.id), [
     "bg-ost-sued-kmu",
     "seca-unternehmensfinanzierung",
-    "startzentrum-ahead-zuerich"
+    "startzentrum-ahead-zuerich",
+    "crowd-li-crowdfunding"
   ]);
+});
+
+test("führt das crowd.li-Ökosystem in den passenden Kategorien", () => {
+  const continuousIds = ["crowd-li", "expert-hub-li", "coworkingspace-li"];
+  const continuous = filterEntries(data.entries, "", "continuous")
+    .filter((entry) => continuousIds.includes(entry.id));
+  const crowdfunding = data.entries.find((entry) => entry.id === "crowd-li-crowdfunding");
+
+  assert.deepEqual(continuous.map((entry) => entry.id), continuousIds);
+  assert.equal(crowdfunding.category, "finance");
 });
 
 test("führt START Vaduz nur einmal und mit offizieller Website", () => {
