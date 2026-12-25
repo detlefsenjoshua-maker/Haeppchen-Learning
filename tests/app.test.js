@@ -92,6 +92,20 @@ test("führt die Kitebeach-Mitgliedschaft mit Saisonpreis und Voraussetzungen", 
   assert.match(entry.description, /Fahrlevel/);
 });
 
+test("führt die Welcome Days mit Programmwoche und Networking-Formaten", () => {
+  const entry = data.entries.find((item) => item.id === "welcome-days-summer-2027");
+  assert.equal(entry.category, "events");
+  assert.equal(entry.date, "01.–05.02.2027");
+  assert.equal(entry.schedule, "Zentrale Welcome Days: 03.–04.02.2027");
+  assert.match(entry.description, /International Dinner/);
+});
+
+test("kennzeichnet Appleby als international ohne aufgeführtes Liechtenstein-Büro", () => {
+  const entry = data.entries.find((item) => item.id === "appleby");
+  assert.equal(entry.location, "International");
+  assert.match(entry.description, /kein Büro in Liechtenstein/);
+});
+
 test("führt START Vaduz nur einmal und mit offizieller Website", () => {
   const result = data.entries.filter((entry) => entry.id === "start-vaduz");
   assert.equal(result.length, 1);

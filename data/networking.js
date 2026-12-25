@@ -99,6 +99,17 @@ const networkingData = {
       price: "Kostenlos"
     },
     {
+      id: "welcome-days-summer-2027",
+      name: "Welcome Days – Summer Semester 2027",
+      category: "events",
+      description: "Programm der Universität Liechtenstein mit Kick-off, Student Fair & Lounge, Welcome-Drink und International Dinner; einzelne Programmpunkte sind zielgruppenspezifisch obligatorisch.",
+      location: "Universität Liechtenstein · Vaduz",
+      date: "01.–05.02.2027",
+      schedule: "Zentrale Welcome Days: 03.–04.02.2027",
+      tags: ["Studierende", "Networking", "Campus"],
+      website: "https://www.uni.li/"
+    },
+    {
       id: "unternehmertag-vaduz-2027",
       name: "Unternehmertag Vaduz 2027",
       category: "events",
@@ -196,6 +207,16 @@ const networkingData = {
       price: "CHF 100.– / Saison",
       tags: ["Kitesurf", "Memberclub", "Sport"],
       website: "https://shop.kitesailing.ch/en/startseite/swisskitesurf/saison-member-kitebeach-silvaplana"
+    },
+    {
+      id: "alpe-suecka",
+      name: "Alpe Sücka",
+      category: "continuous",
+      description: "Alp und Berggasthaus im Saminatal mit Übernachtungsmöglichkeiten.",
+      location: "Saminatal · Triesenberg",
+      schedule: "Ende Mai bis Anfang September",
+      tags: ["Berggasthaus", "Alpe", "Regional"],
+      website: "https://agt.li/index.php/unsere-alpen/alpe-suecka"
     },
     {
       id: "netzwerk-liechtenstein-li",
@@ -490,6 +511,15 @@ const networkingData = {
       website: "https://www.gst-network.com/"
     },
     {
+      id: "appleby",
+      name: "Appleby",
+      category: "companies",
+      description: "Internationale Offshore-Kanzlei mit elf Standorten; im offiziellen Standortverzeichnis ist kein Büro in Liechtenstein aufgeführt.",
+      location: "International",
+      tags: ["Offshore-Recht", "Rechtsberatung", "International"],
+      website: "https://www.applebyglobal.com/locations/"
+    },
+    {
       id: "universitaet-liechtenstein",
       name: "Universität Liechtenstein",
       category: "education",
@@ -556,6 +586,30 @@ const networkingData = {
       category: "other",
       description: "Praxisnotizen zu klarer Selbstvorstellung, verlässlicher Kommunikation, frühzeitigem Erscheinen und dem Verbinden passender Kontakte.",
       tags: ["Selbstvorstellung", "Matchmaking", "Kommunikation"]
+    },
+    {
+      id: "fast-company",
+      name: "Fast Company",
+      category: "other",
+      description: "Wirtschaftsmedium mit Fokus auf Innovation, Technologie, Leadership, Design und Zukunft der Arbeit.",
+      tags: ["Medien", "Innovation", "Technologie"],
+      website: "https://www.fastcompany.com/"
+    },
+    {
+      id: "nzz",
+      name: "NZZ – Neue Zürcher Zeitung",
+      category: "other",
+      description: "Schweizer Nachrichtenmedium mit Hintergründen und Meinungen zu Politik, Wirtschaft, Digital und internationalen Themen.",
+      tags: ["Medien", "Nachrichten", "Wirtschaft"],
+      website: "https://www.nzz.ch/"
+    },
+    {
+      id: "brand-eins",
+      name: "brand eins",
+      category: "other",
+      description: "Wirtschaftsmagazin und Denkplattform über Menschen und Unternehmen, die neue Wege in Wirtschaft und Arbeitswelt gehen.",
+      tags: ["Medien", "Wirtschaft", "Veränderung"],
+      website: "https://www.brandeins.de/"
     }
   ]
 };
