@@ -256,6 +256,27 @@ const networkingData = {
       website: "https://www.coworkingspace.li/"
     },
     {
+      id: "fc-vaduz-tickets",
+      name: "FC Vaduz – Einzel- und Saisonkarten",
+      category: "continuous",
+      description: "Heimspiele des FC Vaduz als wiederkehrender Begegnungsort; Einzeltickets und Saisonkarten sind online erhältlich, Saisonkarten sind übertragbar und digital erhältlich.",
+      location: "Rheinpark Stadion · Vaduz",
+      schedule: "Heimspiele · Saison 2026/27",
+      price: "Saisonkarten 2026/27: Erwachsene CHF 290.––500.–, ermässigt CHF 220.––360.–; Rückrunde zum halben Preis",
+      tags: ["Fussball", "Saisonkarte", "Community", "Sport"],
+      website: "https://www.fcvaduz.li/tickets"
+    },
+    {
+      id: "dompfarrei-st-florin",
+      name: "Dompfarrei St. Florin",
+      category: "continuous",
+      description: "Katholische Dompfarrei mit regelmässigen Gottesdiensten in der Kathedrale St. Florin; Fest- und Chorgottesdienste werden teilweise im Livestream übertragen.",
+      location: "Kathedrale St. Florin · Vaduz",
+      schedule: "Wöchentliche Gottesdienste · aktuelle Zeiten auf der Website",
+      tags: ["Gottesdienste", "Community", "Livestream"],
+      website: "https://www.dompfarrei.li/"
+    },
+    {
       id: "liechtensteinjobs-li",
       name: "liechtensteinjobs.li",
       category: "jobs",
@@ -312,6 +333,16 @@ const networkingData = {
       location: "Triesen",
       tags: ["Personalberatung", "Personalvermittlung", "Recruiting"],
       website: "https://www.gassnerpersonal.li/"
+    },
+    {
+      id: "atu-initiativbewerbung",
+      name: "ATU – Initiativbewerbung",
+      category: "jobs",
+      description: "Initiativbewerbung beim international tätigen Treuhandunternehmen ATU für Interessierte, die keine passende ausgeschriebene Vakanz gefunden haben.",
+      location: "Vaduz",
+      schedule: "Pensum nach Vereinbarung · Eintritt per sofort oder nach Vereinbarung",
+      tags: ["Initiativbewerbung", "Treuhand", "Karriere"],
+      website: "https://atu.li/karriere/initiativbewerbung"
     },
     {
       id: "bg-ost-sued-kmu",
@@ -592,6 +623,70 @@ const networkingData = {
       website: "https://www.fidinam.com/de/"
     },
     {
+      id: "neufeldhof-hoflada",
+      name: "Neufeldhof Hoflada",
+      category: "companies",
+      description: "Hofladen mit regionalen Produkten, Eiern, Fleisch, Geschenkkörben und Vadozner Microgreens.",
+      location: "Vaduz",
+      schedule: "Täglich 08.00–19.00 Uhr",
+      tags: ["Hofladen", "Regionale Produkte", "Geschenkkörbe", "Microgreens"],
+      website: "https://www.neufeldhof.li/hoflada"
+    },
+    {
+      id: "first-advisory",
+      name: "First Advisory",
+      category: "companies",
+      description: "Inhabergeführtes Finanzdienstleistungsunternehmen seit 1954 mit Beratung zu Vermögensstrukturierung, Vermögensverwaltung, Nachfolgeplanung und Governance.",
+      location: "Vaduz",
+      tags: ["Vermögensberatung", "Nachfolgeplanung", "Governance"],
+      website: "https://first.li/"
+    },
+    {
+      id: "griffin-group",
+      name: "Griffin Group",
+      category: "companies",
+      description: "International ausgerichtetes Multi-Family-Office sowie Anbieter von Treuhand- und Corporate Services; Gründung und Verwaltung von Stiftungen und Trusts, Vermögensstrukturierung und Family-Office-Services.",
+      location: "Schaan · international",
+      tags: ["Family Office", "Treuhand", "Stiftungen", "Trusts"],
+      website: "https://griffin.li/"
+    },
+    {
+      id: "gtr-trust",
+      name: "GTR Trust reg.",
+      category: "companies",
+      description: "FMA-lizenziertes Treuhandunternehmen in Vaduz mit mehr als 30 Jahren Erfahrung; Treuhand, Verwaltung, Vermögensverwaltung, Family Office und gemeinnützige Strukturen.",
+      location: "Vaduz",
+      tags: ["Treuhand", "Verwaltung", "Family Office", "Gemeinnützigkeit"],
+      website: "https://gtr-trust.com/"
+    },
+    {
+      id: "lcg-treuhand",
+      name: "LCG Treuhand AG",
+      category: "companies",
+      description: "Konzessioniertes Treuhand- und Steuerberatungsunternehmen in Vaduz; Gründung und Verwaltung von Kapitalgesellschaften, Stiftungen und Trusts sowie Vermögens- und Nachfolgeplanung.",
+      location: "Vaduz",
+      tags: ["Treuhand", "Steuerberatung", "Stiftungen", "Trusts"],
+      website: "https://www.treuhand-liechtenstein.li/"
+    },
+    {
+      id: "continor-treuhand",
+      name: "Continor Treuhand Anstalt",
+      category: "companies",
+      description: "Konzessioniertes liechtensteinisches Treuhandunternehmen für die Gründung und Verwaltung von Rechtsträgern, Stiftungen und Trusts; Nachlassplanung, Vermögenssicherung und gemeinnützige Ziele.",
+      location: "Liechtenstein",
+      tags: ["Treuhand", "Stiftungen", "Trusts", "Nachlassplanung"],
+      website: "https://www.continor.li/"
+    },
+    {
+      id: "fsp-ag",
+      name: "FS+P AG – Felder Sprenger + Partner",
+      category: "companies",
+      description: "Voll lizenziertes Treuhand- und Beratungsunternehmen in Schaan mit Steuerberatung, Vermögenssicherung, Stiftungen und internationaler Beratung.",
+      location: "Schaan",
+      tags: ["Treuhand", "Steuerberatung", "Stiftungen", "Vermögenssicherung"],
+      website: "https://www.fsp.li/"
+    },
+    {
       id: "universitaet-liechtenstein",
       name: "Universität Liechtenstein",
       category: "education",
@@ -655,6 +750,24 @@ const networkingData = {
       website: "https://www.step.org/knowledge-hub/knowledge"
     },
     {
+      id: "vlgst",
+      name: "Vereinigung liechtensteinischer gemeinnütziger Stiftungen und Trusts (VLGST)",
+      category: "associations",
+      description: "Plattform für Dialog und Erfahrungsaustausch zwischen gemeinnützigen Stiftungen und Trusts; Interessenvertretung, gute Förderpraxis und Weiterentwicklung des Philanthropie-Standorts Liechtenstein.",
+      location: "Liechtenstein",
+      tags: ["Philanthropie", "Stiftungen", "Trusts", "Erfahrungsaustausch"],
+      website: "https://www.vlgst.li/"
+    },
+    {
+      id: "philea",
+      name: "Philea – Philanthropy Europe Association",
+      category: "associations",
+      description: "Europäischer Philanthropieverband mit Mitgliedern in über 30 Ländern; vernetzt Stiftungen und Infrastrukturorganisationen und verstärkt die gemeinsame Stimme der Philanthropie.",
+      location: "Brüssel · Europa",
+      tags: ["Philanthropie", "Stiftungen", "Netzwerk", "Europa"],
+      website: "https://philea.eu/about/about-philea/"
+    },
+    {
       id: "podcast-ki-schweizer-wirtschaftspruefung",
       name: "Podcast: KI in der Schweizer Wirtschaftsprüfung",
       category: "other",
@@ -700,6 +813,26 @@ const networkingData = {
       location: "Zug · Schweiz",
       tags: ["Handelsregister", "KI", "CRM", "Recherche"],
       website: "https://graph.swiss/"
+    },
+    {
+      id: "stifta",
+      name: "Stiftungs- und Trustaufsichtsbehörde (STIFTA)",
+      category: "other",
+      description: "Aufsichtsbehörde des Amtes für Justiz für gemeinnützige Stiftungen und Trusts sowie bestimmte gemeinnützige Anstalten; hervorgegangen aus der Stiftungsaufsichtsbehörde (STIFA).",
+      location: "Vaduz",
+      tags: ["Behöre", "Stiftungen", "Trusts", "Aufsicht"],
+      website: "https://www.stifa.li/de/"
+    },
+    {
+      id: "vaterland-homepage-mehr",
+      name: "Vaterland – Homepage & mehr Monatsabo",
+      category: "other",
+      description: "Digitalabo mit unbegrenztem Zugriff auf vaterland.li und die App, E-Papern von Liewo, KuL und Vaterland Magazine sowie dem Vaterland-WhatsApp-Kanal.",
+      location: "Liechtenstein · digital",
+      schedule: "Monatsabo",
+      price: "CHF 12.90 / Monat",
+      tags: ["Medien", "Digitalabo", "Nachrichten", "WhatsApp"],
+      website: "https://www.vaterland.li/abo-services/formulare/weitere-abos-preisvorteile-art-420436"
     }
   ]
 };

@@ -178,3 +178,49 @@ test("Einträge verwenden erlaubte Felder, eindeutige IDs und vorhandene Kategor
     });
   });
 });
+
+test("verwendet aktuelle Namen und offizielle Websites der letzten Organisationen", () => {
+  const expected = {
+    "gtr-trust": ["GTR Trust reg.", "https://gtr-trust.com/"],
+    "lcg-treuhand": ["LCG Treuhand AG", "https://www.treuhand-liechtenstein.li/"],
+    "fsp-ag": ["FS+P AG – Felder Sprenger + Partner", "https://www.fsp.li/"],
+    "philea": ["Philea – Philanthropy Europe Association", "https://philea.eu/about/about-philea/"],
+    "stifta": ["Stiftungs- und Trustaufsichtsbehörde (STIFTA)", "https://www.stifa.li/de/"]
+  };
+
+  Object.entries(expected).forEach(([id, [name, website]]) => {
+    const entry = data.entries.find((item) => item.id === id);
+    assert.ok(entry, id);
+    assert.equal(entry.name, name);
+    assert.equal(entry.website, website);
+  });
+});
+
+test("führt die ATU-Initiativbewerbung als eigenes Jobangebot", () => {
+  const entry = data.entries.find((item) => item.id === "atu-initiativbewerbung");
+  assert.equal(entry.category, "jobs");
+  assert.equal(entry.location, "Vaduz");
+  assert.match(entry.schedule, /Pensum nach Vereinbarung/);
+  assert.match(entry.schedule, /Eintritt per sofort oder nach Vereinbarung/);
+  assert.equal(entry.website, "https://atu.li/karriere/initiativbewerbung");
+  assert.equal(data.entries.filter((item) => item.name === "Allgemeines Treuunternehmen (ATU)").length, 1);
+});
+
+test("führt FC Vaduz mit öffentlichen Saisonpreisen und Ticketlink", () => {
+  const entry = data.entries.find((item) => item.id === "fc-vaduz-tickets");
+  assert.equal(entry.category, "continuous");
+  assert.match(entry.price, /CHF 290.––500.–/);
+  assert.match(entry.price, /CHF 220.––360.–/);
+  assert.match(entry.price, /Rückrunde zum halben Preis/);
+  assert.equal(entry.website, "https://www.fcvaduz.li/tickets");
+});
+
+test("übernimmt Hofladen-Öffnungszeiten und Vaterland-Abo-Preis", () => {
+  const hoflada = data.entries.find((item) => item.id === "neufeldhof-hoflada");
+  const vaterland = data.entries.find((item) => item.id === "vaterland-homepage-mehr");
+  assert.equal(hoflada.schedule, "Täglich 08.00–19.00 Uhr");
+  assert.equal(hoflada.website, "https://www.neufeldhof.li/hoflada");
+  assert.equal(vaterland.price, "CHF 12.90 / Monat");
+  assert.match(vaterland.description, /E-Paper/);
+  assert.match(vaterland.description, /WhatsApp-Kanal/);
+});
