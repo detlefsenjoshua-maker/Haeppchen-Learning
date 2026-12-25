@@ -11,9 +11,24 @@ const networkingData = {
       shortLabel: "Kontinuierlich"
     },
     {
-      id: "organizations",
-      label: "Stiftungen & Unternehmen",
-      shortLabel: "Organisationen"
+      id: "foundations",
+      label: "Stiftungen",
+      shortLabel: "Stiftungen"
+    },
+    {
+      id: "companies",
+      label: "Unternehmen",
+      shortLabel: "Unternehmen"
+    },
+    {
+      id: "education",
+      label: "Bildung, Universität & Forschung",
+      shortLabel: "Bildung & Forschung"
+    },
+    {
+      id: "associations",
+      label: "Vereine & Verbände",
+      shortLabel: "Vereine & Verbände"
     },
     {
       id: "other",
@@ -21,7 +36,278 @@ const networkingData = {
       shortLabel: "Weitere"
     }
   ],
-  entries: []
+  entries: [
+    {
+      id: "start-summit-2027",
+      name: "START Summit",
+      category: "events",
+      location: "St. Gallen",
+      date: "18.–19.03.2027",
+      price: "119 CHF"
+    },
+    {
+      id: "ai-mountain-summit-2027",
+      name: "AI Mountain Summit",
+      category: "events",
+      description: "Summit zu künstlicher Intelligenz in Laax.",
+      location: "Laax",
+      date: "11.06.2027",
+      price: "450 CHF"
+    },
+    {
+      id: "digital-summit-2027",
+      name: "Digital Summit 2027",
+      category: "events",
+      description: "Länderübergreifende Digitalisierungskonferenz in Vaduz.",
+      location: "Vaduz",
+      date: "16.03.2027",
+      price: "150 CHF"
+    },
+    {
+      id: "tech-summit-davos-2027",
+      name: "Tech Summit",
+      category: "events",
+      location: "Davos",
+      date: "02.–05.06.2027"
+    },
+    {
+      id: "finance-forum-liechtenstein-2027",
+      name: "Finance Forum Liechtenstein",
+      category: "events",
+      description: "Jährliche Finanzplatz-Konferenz in Vaduz.",
+      location: "Vaduz",
+      date: "19.05.2027",
+      price: "120 CHF"
+    },
+    {
+      id: "karrieretag-uni-liechtenstein-2027",
+      name: "Karrieretag Uni Liechtenstein",
+      category: "events",
+      description: "Karriereanlass der Universität Liechtenstein.",
+      location: "Vaduz",
+      date: "05.11.2027",
+      price: "Kostenlos"
+    },
+    {
+      id: "unternehmertag-vaduz-2027",
+      name: "Unternehmertag Vaduz 2027",
+      category: "events",
+      description: "Jährliche Wirtschaftsgrossveranstaltung in Vaduz.",
+      location: "Vaduz",
+      date: "30.06.2027",
+      price: "120 CHF"
+    },
+    {
+      id: "chasing-cancellara",
+      name: "Chasing Cancellara",
+      category: "events",
+      description: "Radsport-Event; Termin, Ort und weitere Details sind noch offen."
+    },
+    {
+      id: "netzwerk-ostschweiz",
+      name: "Netzwerk Ostschweiz",
+      category: "continuous",
+      description: "Netzwerkanlässe in der Ostschweiz.",
+      location: "Ostschweiz",
+      schedule: "Diverse Anlässe",
+      price: "70 CHF, abhängig vom Event"
+    },
+    {
+      id: "start-vaduz",
+      name: "START Vaduz",
+      category: "continuous",
+      description: "START-Netzwerkanlässe in Vaduz.",
+      location: "Vaduz",
+      schedule: "Diverse Anlässe",
+      price: "Kostenlos"
+    },
+    {
+      id: "finance-after-work-lecture-vaduz",
+      name: "Liechtenstein Finance After-Work Lecture Vaduz",
+      category: "continuous",
+      description: "After-Work-Vortragsreihe von Liechtenstein Finance.",
+      location: "Vaduz",
+      schedule: "Diverse Termine"
+    },
+    {
+      id: "segel-surfing-club-liechtenstein",
+      name: "Segel Surfing Club Liechtenstein",
+      category: "continuous",
+      description: "Segel- und Surfclub in Liechtenstein.",
+      location: "Walensee",
+      schedule: "Diverse Aktivitäten",
+      price: "Divers"
+    },
+    {
+      id: "yacht-club-fuerstentum-liechtenstein",
+      name: "Yacht Club Fürstentum Liechtenstein",
+      category: "continuous",
+      description: "Yachtclub mit Revier am Walensee und Bodensee.",
+      location: "Schaan · Walensee/Bodensee",
+      schedule: "Diverse Aktivitäten",
+      price: "Effektiv kostenlos"
+    },
+    {
+      id: "lpcs-finance-club",
+      name: "LPCS Finance Club",
+      category: "continuous",
+      description: "Studierendenorganisation der Universität Liechtenstein mit Unternehmenskontakten.",
+      location: "Vaduz",
+      schedule: "Workshops, Case Competitions und Vereinsanlässe",
+      price: "Kostenlos nach Bewerbung und Interview",
+      tags: ["Studierende", "Finance", "Workshops"]
+    },
+    {
+      id: "gis-podcast",
+      name: "GIS Podcast",
+      category: "continuous",
+      description: "Podcast von Geopolitical Intelligence Services zu geopolitischen Themen."
+    },
+    {
+      id: "fuerst-franz-josef-stiftung",
+      name: "Fürst Franz Josef von Liechtenstein Stiftung",
+      category: "foundations",
+      description: "Gemeinnützige Stiftung des fürstlichen Hauses Liechtenstein."
+    },
+    {
+      id: "haus-gutenberg-stiftung",
+      name: "Haus Gutenberg Stiftung",
+      category: "foundations",
+      description: "Stiftung aus der Ausgangsliste; weitere Informationen folgen."
+    },
+    {
+      id: "hilti-foundation",
+      name: "HILTI Foundation",
+      category: "foundations",
+      description: "Stiftung aus der Ausgangsliste; weitere Informationen folgen."
+    },
+    {
+      id: "gis-geopolitical-intelligence-services",
+      name: "GIS – Geopolitical Intelligence Services AG",
+      category: "companies",
+      description: "Geopolitischer Think Tank und Beratungsdienst mit Sitz in Vaduz.",
+      location: "Vaduz",
+      tags: ["Geopolitik", "Think Tank"]
+    },
+    {
+      id: "areva",
+      name: "AREVA Allgemeine Revisions- und Treuhand AG",
+      category: "companies",
+      description: "Wirtschaftsprüfungs- und Treuhandgesellschaft.",
+      location: "Vaduz · Buchs SG",
+      tags: ["Wirtschaftsprüfung", "Treuhand"]
+    },
+    {
+      id: "aac-revision",
+      name: "AAC Revision AG",
+      category: "companies",
+      description: "Wirtschaftsprüfungs- und Treuhandgruppe.",
+      location: "Triesen",
+      tags: ["Wirtschaftsprüfung", "Treuhand"]
+    },
+    {
+      id: "audita",
+      name: "Audita Revisions-AG",
+      category: "companies",
+      description: "Unabhängige Wirtschaftsprüfungs- und Beratungsgesellschaft.",
+      location: "Vaduz",
+      tags: ["Wirtschaftsprüfung", "Beratung"]
+    },
+    {
+      id: "bdo-liechtenstein",
+      name: "BDO Liechtenstein",
+      category: "companies",
+      description: "Liechtensteiner Mitglied des internationalen BDO-Netzwerks mit Schwerpunkt Wirtschaftsprüfung.",
+      location: "Vaduz",
+      tags: ["Wirtschaftsprüfung"]
+    },
+    {
+      id: "pwc-liechtenstein",
+      name: "PwC Liechtenstein",
+      category: "companies",
+      description: "Wirtschaftsprüfungs- und Assurance-Angebote, unter anderem für Asset Management.",
+      location: "Vaduz",
+      tags: ["Wirtschaftsprüfung", "Asset Management"]
+    },
+    {
+      id: "andrass",
+      name: "ANDRASS Wirtschaftsprüfung GmbH",
+      category: "companies",
+      description: "Wirtschaftsprüfungsgesellschaft in Triesen.",
+      location: "Triesen",
+      tags: ["Wirtschaftsprüfung"]
+    },
+    {
+      id: "lirex",
+      name: "LIREX AG",
+      category: "companies",
+      description: "Treuhand- und Wirtschaftsprüfungsgesellschaft.",
+      location: "Vaduz · St. Gallen",
+      tags: ["Wirtschaftsprüfung", "Treuhand"]
+    },
+    {
+      id: "congenia",
+      name: "Congenia Audit Anstalt",
+      category: "companies",
+      description: "Wirtschaftsprüfungsgesellschaft in Eschen.",
+      location: "Eschen",
+      tags: ["Wirtschaftsprüfung"]
+    },
+    {
+      id: "universitaet-liechtenstein",
+      name: "Universität Liechtenstein",
+      category: "education",
+      description: "Universität mit Studien-, Forschungs- und Karriereangeboten.",
+      location: "Vaduz"
+    },
+    {
+      id: "liechtenstein-institut",
+      name: "Liechtenstein Institut",
+      category: "education",
+      description: "Forschungsinstitut zu Recht, Politik, Wirtschaft und Geschichte.",
+      location: "Bendern",
+      schedule: "Diverse Veranstaltungen",
+      price: "Diverse Angebote kostenlos"
+    },
+    {
+      id: "career-service-uni-liechtenstein",
+      name: "Career Service Uni Liechtenstein",
+      category: "education",
+      description: "Career-Service-Angebot der Universität Liechtenstein.",
+      location: "Vaduz",
+      schedule: "Diverse Angebote",
+      price: "Divers"
+    },
+    {
+      id: "univision-studentische-ub",
+      name: "UniVision studentische UB",
+      category: "education",
+      description: "Studentisches Angebot in Vaduz.",
+      location: "Vaduz",
+      schedule: "Diverse Angebote",
+      price: "Kostenlos"
+    },
+    {
+      id: "liechtenstein-finance",
+      name: "Liechtenstein Finance",
+      category: "associations",
+      description: "Dachorganisation des liechtensteinischen Finanzplatzes."
+    },
+    {
+      id: "wirtschaftspruefer-vereinigung",
+      name: "Liechtensteinische Wirtschaftsprüfer-Vereinigung (WPV)",
+      category: "associations",
+      description: "Berufsverband der Wirtschaftsprüfer in Liechtenstein.",
+      website: "https://wpv.li"
+    },
+    {
+      id: "treuhandkammer",
+      name: "Liechtensteinische Treuhandkammer",
+      category: "associations",
+      description: "Berufsorganisation im Treuhandwesen mit Ausbildungsangeboten.",
+      website: "https://thk.li"
+    }
+  ]
 };
 
 globalThis.NETWORKING_DATA = networkingData;

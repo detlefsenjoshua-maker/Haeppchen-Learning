@@ -10,13 +10,14 @@ const entries = [
     category: "events",
     description: "Austausch für Gründer",
     location: "Vaduz",
+    price: "119 CHF",
     tags: ["Gründen", "Kontakte"],
     website: "https://example.org"
   },
   {
-    id: "organization-1",
+    id: "foundation-1",
     name: "Regionale Stiftung",
-    category: "organizations",
+    category: "foundations",
     description: "Förderung von Bildung",
     location: "Sargans",
     tags: ["Bildung"]
@@ -47,6 +48,11 @@ test("kombiniert Freitextsuche und Kategorie", () => {
   assert.deepEqual(result.map((entry) => entry.id), ["continuous-1"]);
 });
 
+test("berücksichtigt Preisangaben in der Suche", () => {
+  const result = filterEntries(entries, "119");
+  assert.deepEqual(result.map((entry) => entry.id), ["event-1"]);
+});
+
 test("liefert bei leerer Suche alle Einträge", () => {
   assert.equal(filterEntries(entries).length, entries.length);
 });
@@ -69,9 +75,24 @@ test("Kategorien haben eindeutige IDs und Beschriftungen", () => {
   });
 });
 
-test("Einträge verwenden eindeutige IDs und vorhandene Kategorien", () => {
+test("Einträge verwenden erlaubte Felder, eindeutige IDs und vorhandene Kategorien", () => {
   const categoryIds = new Set(data.categories.map((category) => category.id));
   const entryIds = data.entries.map((entry) => entry.id);
+  const allowedFields = new Set([
+    "id",
+    "name",
+    "category",
+    "description",
+    "location",
+    "date",
+    "schedule",
+    "price",
+    "focus",
+    "tags",
+    "website"
+  ]);
+
+  assert.ok(data.entries.length > 0);
   assert.equal(new Set(entryIds).size, entryIds.length);
 
   data.entries.forEach((entry) => {
@@ -79,5 +100,8 @@ test("Einträge verwenden eindeutige IDs und vorhandene Kategorien", () => {
     assert.ok(entry.name);
     assert.ok(categoryIds.has(entry.category));
     assert.equal(safeUrl(entry.website) !== null || !entry.website, true);
+    Object.keys(entry).forEach((field) => {
+      assert.ok(allowedFields.has(field), `Unerwartetes Feld: ${field}`);
+    });
   });
 });

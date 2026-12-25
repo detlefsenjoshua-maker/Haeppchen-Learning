@@ -36,6 +36,7 @@
         entry.location,
         entry.date,
         entry.schedule,
+        entry.price,
         entry.focus,
         ...(Array.isArray(entry.tags) ? entry.tags : [])
       ].filter(Boolean).join(" "));
@@ -82,6 +83,7 @@
     appendMeta(meta, "Ort", entry.location);
     appendMeta(meta, "Datum", entry.date);
     appendMeta(meta, "Rhythmus", entry.schedule);
+    appendMeta(meta, "Preis", entry.price);
     appendMeta(meta, "Fokus", entry.focus);
 
     if (meta.children.length > 0) {

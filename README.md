@@ -16,11 +16,16 @@ Anschliessend `http://127.0.0.1:8080` öffnen.
 
 Kategorien und Einträge werden zentral in `data/networking.js` gepflegt. Die App bietet Suche sowie Filter nach Kategorie.
 
+Die ersten Einträge stammen aus bereitgestellten Arbeitslisten und sind nicht unabhängig verifiziert. Personenbezogene Kontakt-, Rollen- und Verwandtschaftszuordnungen werden nicht veröffentlicht.
+
 Vorhandene Kategorien:
 
 - `events`: Events
 - `continuous`: Indirektes und kontinuierliches Networking
-- `organizations`: Stiftungen und Unternehmen
+- `foundations`: Stiftungen
+- `companies`: Unternehmen
+- `education`: Bildung, Universität und Forschung
+- `associations`: Vereine und Verbände
 - `other`: Weitere Möglichkeiten
 
 Jeder Eintrag in `entries` unterstützt folgende Felder:
@@ -34,6 +39,7 @@ Jeder Eintrag in `entries` unterstützt folgende Felder:
 | `location` | Nein | Ort oder Region |
 | `date` | Nein | Datum oder Zeitraum, besonders für Events |
 | `schedule` | Nein | Rhythmus bei kontinuierlichen Formaten |
+| `price` | Nein | Preis oder Kostenhinweis |
 | `focus` | Nein | Thematischer Schwerpunkt |
 | `tags` | Nein | Array mit Stichworten |
 | `website` | Nein | Öffentliche HTTP- oder HTTPS-Adresse |
