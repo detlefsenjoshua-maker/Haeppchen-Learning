@@ -106,6 +106,20 @@ test("kennzeichnet Appleby als international ohne aufgef체hrtes Liechtenstein-B�
   assert.match(entry.description, /kein B체ro in Liechtenstein/);
 });
 
+test("verwendet f체r Marxer den aktuellen Namen und die offizielle Website", () => {
+  const entry = data.entries.find((item) => item.id === "marxer-attorneys");
+  assert.equal(entry.name, "Marxer Attorneys");
+  assert.equal(entry.website, "https://www.marxer.law/");
+});
+
+test("f체hrt Swiss Graph mit offiziellem Namen, Kategorie und Website", () => {
+  const entry = data.entries.find((item) => item.id === "swiss-graph");
+  assert.equal(entry.name, "Swiss Graph");
+  assert.equal(entry.category, "other");
+  assert.equal(entry.website, "https://graph.swiss/");
+  assert.equal("examples" in entry, false);
+});
+
 test("f체hrt START Vaduz nur einmal und mit offizieller Website", () => {
   const result = data.entries.filter((entry) => entry.id === "start-vaduz");
   assert.equal(result.length, 1);

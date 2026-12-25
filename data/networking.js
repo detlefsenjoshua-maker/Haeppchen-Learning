@@ -520,6 +520,78 @@ const networkingData = {
       website: "https://www.applebyglobal.com/locations/"
     },
     {
+      id: "accuro-fund-solutions",
+      name: "Accuro Fund Solutions AG",
+      category: "companies",
+      description: "One-Stop-Shop für Fondslösungen mit Fokus auf Liechtenstein und weitere Domizile; Fondsadministration, Reporting, Middle Office, Riskmanagement und Fondsgründungen.",
+      location: "Vaduz",
+      tags: ["Fonds", "Fund Administration", "Fondsgründung"],
+      website: "https://www.accuro-funds.li/"
+    },
+    {
+      id: "atu-allgemeines-treuunternehmen",
+      name: "Allgemeines Treuunternehmen (ATU)",
+      category: "companies",
+      description: "International tätiges Treuhand- und Beratungsunternehmen für Vermögensstrukturierung, Steuerberatung, Family Office und Nachfolgeplanung.",
+      location: "Liechtenstein · international",
+      tags: ["Treuhand", "Vermögensstrukturierung", "Family Office"],
+      website: "https://atu.li/"
+    },
+    {
+      id: "marxer-attorneys",
+      name: "Marxer Attorneys",
+      category: "companies",
+      description: "Rechtsanwaltskanzlei in Vaduz mit Fachbereichen unter anderem Bank- und Kapitalmarktrecht, Gesellschaftsrecht/M&A, Steuerrecht, Compliance und Private Clients.",
+      location: "Vaduz",
+      tags: ["Rechtsberatung", "M&A", "Compliance"],
+      website: "https://www.marxer.law/"
+    },
+    {
+      id: "industrie-finanzkontor",
+      name: "Industrie- und Finanzkontor Etablissement",
+      category: "companies",
+      description: "International ausgerichtetes Treuhandunternehmen mit Expertise in grenzüberschreitender Vermögensstrukturierung und generationenübergreifender Vermögenserhaltung.",
+      location: "Liechtenstein",
+      tags: ["Treuhand", "Vermögensstrukturierung", "Nachfolge"],
+      website: "https://www.iuf.li/de/"
+    },
+    {
+      id: "schreiber-zindel-treuhand",
+      name: "Schreiber & Zindel Treuhand-Anstalt",
+      category: "companies",
+      description: "Errichtung und Verwaltung von Rechtsträgern, Vermögensstrukturierung, Buchhaltung, Steuern, Fintech und Nachfolgeplanung.",
+      location: "Vaduz",
+      tags: ["Treuhand", "Fintech", "Nachfolgeplanung"],
+      website: "https://www.szta.li/"
+    },
+    {
+      id: "audina-treuhand",
+      name: "Audina Treuhand AG",
+      category: "companies",
+      description: "Family Office, Treuhand, Vermögensschutz, internationale Steuerplanung und Nachfolgeplanung mit Standort in Vaduz.",
+      location: "Vaduz",
+      tags: ["Family Office", "Treuhand", "Vermögensschutz"],
+      website: "https://www.audina.com/en/services/family-office"
+    },
+    {
+      id: "ernst-nigg-treuhand",
+      name: "Ernst Nigg Treuhand- und Verwaltungsanstalt",
+      category: "companies",
+      description: "Konzeption und Betreuung privater und unternehmerischer Strukturen, Ansiedelung, Verwaltung und Steuerberatung in Liechtenstein.",
+      location: "Vaduz",
+      tags: ["Treuhand", "Verwaltung", "Steuerberatung"],
+      website: "https://www.etrust.cc/de/"
+    },
+    {
+      id: "fidinam",
+      name: "Fidinam",
+      category: "companies",
+      description: "Steuer-, Wirtschafts-, Immobilien- und Digitalberatung für Privatpersonen, Unternehmen und institutionelle Kunden in der Schweiz.",
+      location: "Schweiz",
+      tags: ["Steuerberatung", "Unternehmensberatung", "Digitalberatung"],
+      website: "https://www.fidinam.com/de/"
+    },
+    {
       id: "universitaet-liechtenstein",
       name: "Universität Liechtenstein",
       category: "education",
@@ -574,6 +646,15 @@ const networkingData = {
       website: "https://thk.li"
     },
     {
+      id: "step-knowledge-hub",
+      name: "STEP – Society of Trust and Estate Practitioners",
+      category: "associations",
+      description: "Internationale Fachvereinigung für Trust- und Nachlassplanung mit Knowledge Hub, Fachinhalten, Events und Membership.",
+      location: "International",
+      tags: ["Trusts", "Estate Planning", "Fachnetzwerk"],
+      website: "https://www.step.org/knowledge-hub/knowledge"
+    },
+    {
       id: "podcast-ki-schweizer-wirtschaftspruefung",
       name: "Podcast: KI in der Schweizer Wirtschaftsprüfung",
       category: "other",
@@ -610,6 +691,15 @@ const networkingData = {
       description: "Wirtschaftsmagazin und Denkplattform über Menschen und Unternehmen, die neue Wege in Wirtschaft und Arbeitswelt gehen.",
       tags: ["Medien", "Wirtschaft", "Veränderung"],
       website: "https://www.brandeins.de/"
+    },
+    {
+      id: "swiss-graph",
+      name: "Swiss Graph",
+      category: "other",
+      description: "KI-Konnektor für Handelsregister-Recherche zu Unternehmen und Personen sowie CRM- und Rechnungsworkflows; Änderungen werden zur Bestätigung vorgelegt.",
+      location: "Zug · Schweiz",
+      tags: ["Handelsregister", "KI", "CRM", "Recherche"],
+      website: "https://graph.swiss/"
     }
   ]
 };
